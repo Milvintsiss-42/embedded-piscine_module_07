@@ -11,7 +11,7 @@ int	main(void)
 	// EEPROM contains 1Kbytes of data (doc section 8.4)
 	for (uint16_t adress = 0x00; adress < EEPROM_SIZE_BYTES; adress += 0x10)
 	{
-		uart_printhex(adress, 7);
+		uart_printhex(adress, 8);
 
 		for (uint16_t i = 0; i < 0x10; i++)
 		{
